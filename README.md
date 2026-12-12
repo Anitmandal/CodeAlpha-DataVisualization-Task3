@@ -71,6 +71,8 @@ CodeAlpha_DataVisualization_Task3/
    `notebooks/01_data_visualization.ipynb`
 4. Run all cells in Jupyter Notebook or VS Code.
 
+**Dataset:** The Sample Superstore dataset is provided in the `dataset` folder. The notebook loads it using a relative file path.
+
 ### Key Findings
 
 - Technology generated the highest sales and profit among product categories.
